@@ -12,7 +12,7 @@
       - INVERSE_INTRINSIC_CALIBRATION
       - JPEG_IMAGE
       - RGB_INFO
-    ip: 192.168.0.69
+    ip: 192.168.1.69
     pcic_port: 50010  # port0 of the VPU (2D data)
     publish_best_effort: false # If true, most sensor messages will be published best_effort instead of reliable
     publish_uncompressed: true  # If true, launch will spawn a republish node to provide rgb_uncompressed image only for RGB
@@ -34,7 +34,7 @@
       - INVERSE_INTRINSIC_CALIBRATION
       - JPEG_IMAGE
       - RGB_INFO
-    ip: 192.168.0.69
+    ip: 192.168.1.69
     pcic_port: 50011  # port1 of the VPU (2D data)
     publish_best_effort: false # If true, most sensor messages will be published best_effort instead of reliable
     publish_uncompressed: true  # If true, launch will spawn a republish node to provide rgb_uncompressed image only for RGB
@@ -61,7 +61,7 @@
       - REFLECTIVITY
       - TOF_INFO
       - XYZ
-    ip: 192.168.0.69
+    ip: 192.168.1.69
     pcic_port: 50012  # port2 of the VPU (3D data)
     publish_best_effort: false # If true, most sensor messages will be published best_effort instead of reliable
     publish_uncompressed: true  # If true, launch will spawn a republish node to provide rgb_uncompressed image only for RGB
@@ -88,7 +88,7 @@
       - REFLECTIVITY
       - TOF_INFO
       - XYZ
-    ip: 192.168.0.69
+    ip: 192.168.1.69
     pcic_port: 50013  # port3 of the VPU (3D data)
     publish_best_effort: false # If true, most sensor messages will be published best_effort instead of reliable
     publish_uncompressed: true  # If true, launch will spawn a republish node to provide rgb_uncompressed image only for RGB

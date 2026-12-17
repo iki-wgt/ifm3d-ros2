@@ -8,16 +8,16 @@ set -euo pipefail
 ##############
 # For AMD64 (default)
 ##############
-#ARCH="amd64"
-#BASE_IMAGE="ros"            # Official multi-arch ROS image
-#TAG=ifm3d-ros2:humble-amd64
+ARCH="amd64"
+BASE_IMAGE="ros"            # Official multi-arch ROS image
+TAG=ifm3d-ros2:humble-amd64
 
 ##############
 # For ARM64 (native arm64 or cross from amd64 with CROSS=1)
 ##############
-ARCH="arm64"
-BASE_IMAGE="ros"              # Use multi-arch image
-TAG=ifm3d-ros2:humble-arm64
+# ARCH="arm64"
+# BASE_IMAGE="ros"              # Use multi-arch image
+# TAG=ifm3d-ros2:humble-arm64
 
 ##############
 # Common arguments
